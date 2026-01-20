@@ -1,0 +1,9 @@
+{
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "name": "open   only 18+ 1",
+  "description": "",
+  "prompt": ""
+}
